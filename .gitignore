@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+.env
+
+# Node
+node_modules/
+package-lock.json
+
+# VS Code
+.vscode/

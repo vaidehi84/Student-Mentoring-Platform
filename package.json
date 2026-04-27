@@ -1,0 +1,14 @@
+{
+  "name": "student-mentoring-platform",
+  "version": "1.0.0",
+  "description": "Real-time notification server for the Student Mentoring Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.4",
+    "socket.io": "^4.7.2"
+  }
+}
